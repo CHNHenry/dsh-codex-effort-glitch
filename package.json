@@ -1,0 +1,55 @@
+{
+  "name": "dsh-codex-effort-glitch",
+  "version": "1.0.1",
+  "description": "dsh-codex-effort-slider 的配套插件：把 DeepSeek Harness 的推理等级文字换成 glitch-text 故障化渲染 / Glitch-text rendering for the reasoning-effort label in DeepSeek Harness",
+  "license": "MIT",
+  "author": "CHNHenry",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CHNHenry/dsh-codex-effort-glitch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CHNHenry/dsh-codex-effort-glitch/issues"
+  },
+  "homepage": "https://github.com/CHNHenry/dsh-codex-effort-glitch#readme",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "install-profile.ps1",
+    "install.cmd",
+    "LICENSE",
+    "test",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/client.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "reasoning-effort",
+    "glitch-text",
+    "ui"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
